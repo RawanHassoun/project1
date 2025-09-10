@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css">
+    <title>Form</title>
+    
+  </head>
+
+  <body id="boody">
+    
+    <nav class="nav">
+      <img src="./image/logo.png" alt="Logo" />
+
+
+       <div class="logo">موقعي</div>
+
+    <!-- Checkbox للتحكم بدون JavaScript -->
+    <input type="checkbox" id="menu-checkbox" />
+
+    <!-- زر ☰ مربوط بالـ checkbox -->
+    <label for="menu-checkbox" class="menu-toggle">☰</label>
+
+    
+
+      <ul class="links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#feature">Featured</a></li>
+        <li><a href="#arrival">Arrivals</a></li>
+        <li><a href="#review">Reviews</a></li>
+        <li><a href="#blog">Blog</a></li>
+      </ul>
+
+       <!-- قائمة الموبايل -->
+    <ul class="mobile-menu">
+      <li><a href="#">الرئيسية</a></li>
+      <li><a href="#">من نحن</a></li>
+      <li><a href="#">الخدمات</a></li>
+      <li><a href="#">تواصل معنا</a></li>
+    </ul>
+
+    
+      <div class="icon">
+
+
+        <div class="search-container">
+           <button class="search-icon" onclick="toggleSearch()">
+              <i class="fa fa-fw fa-search"></i>
+           </button>
+           <input type="text" id="searchBox" placeholder="Search in paragraph..." oninput="searchText()" />
+
+        </div>
+       
+
+        <label for="colorPicker" class="color-icon">
+           <i class="fa-solid fa-palette"></i> <!-- أيقونة لوحة ألوان -->
+        </label>
+        <input type="color" id="colorPicker" />
+       
+        <i class="fa-solid fa-circle-half-stroke"></i>
+      </div>
+    </nav>
+
+
+    <div class="main" id="home">
+
+      <div class="home">
+        <div class="home-left">
+          <h1>
+            WELCOME TO <br />
+            <span> BOOK STORE</span>
+          </h1>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat
+            <br />
+            neque consectetur placeat ratione commodi dolorum autem, modi<br />
+            quis repellat labore deleniti pariatur minus totam soluta
+            consequatur. Magnam fugiat architecto natus?
+          </p>
+
+          <button class="btn">Learn More</button>
+        </div>
+        <div class="home-right">
+          <img src="./image/table.png" alt="books image" />
+        </div>
+      </div>
+
+      <div id="services">
+        <div class="service">
+          <i class="fa-solid fa-truck-fast"></i>
+          <h2>Fast Delivery</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div class="service">
+          <i class="fa-solid fa-headset"></i>
+          <h2>24 x 7 Services</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div class="service">
+          <i class="fa-solid fa-tag"></i>
+          <h2>Best Deal</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+        <div id="securePayment" class="service">
+          <i class="fa-solid fa-lock"></i>
+          <h2>Secure Payment</h2>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="feature" id="feature">
+      <div class="h2feature">
+        <h2>Featured Books</h2>
+      </div>
+      <div class="all-feature-book">
+        <div class="feature-book">
+          <img class="image" src="./image/book_1.jpg" />
+          <h3>Featured books</h3>
+          <p class="book-auther">John Deo</p>
+          <p class="book-category">Thriller, Horror, Romance</p>
+          <p class="price-after">
+            25.50$
+            <span class="price-before">28.40</span>
+          </p>
+          <button class="feature-btn">Learn more</button>
+        </div>
+
+        <div class="feature-book">
+          <img class="image" src="./image/book_2.jpg" />
+          <h3>Featured books</h3>
+          <p class="book-auther">John Deo</p>
+          <p class="book-category">Thriller, Horror, Romance</p>
+          <p class="price-after">
+            25.50$
+            <span class="price-before">28.40</span>
+          </p>
+          <button class="feature-btn">Learn more</button>
+        </div>
+        <div class="feature-book">
+          <img class="image" src="./image/book_3.jpg" />
+          <h3>Featured books</h3>
+          <p class="book-auther">John Deo</p>
+          <p class="book-category">Thriller, Horror, Romance</p>
+          <p class="price-after">
+            25.50$
+            <span class="price-before">28.40</span>
+          </p>
+          <button class="feature-btn">Learn more</button>
+        </div>
+        <div class="feature-book">
+          <img class="image" src="./image/book_4.jpg" />
+          <h3>Featured books</h3>
+          <p class="book-auther">John Deo</p>
+          <p class="book-category">Thriller, Horror, Romance</p>
+          <p class="price-after">
+            25.50$
+            <span class="price-before">28.40</span>
+          </p>
+          <button class="feature-btn">Learn more</button>
+        </div>
+        <div class="feature-book">
+          <img class="image" src="./image/book_5.jpg" />
+          <h3>Featured books</h3>
+          <p class="book-auther">John Deo</p>
+          <p class="book-category">Thriller, Horror, Romance</p>
+          <p class="price-after">
+            25.50$
+            <span class="price-before">28.40</span>
+          </p>
+          <button class="feature-btn">Learn more</button>
+        </div>
+        <div class="feature-book">
+          <img class="image" src="./image/book_6.jpg" />
+          <h3>Featured books</h3>
+          <p class="book-auther">John Deo</p>
+          <p class="book-category">Thriller, Horror, Romance</p>
+          <p class="price-after">
+            25.50$
+            <span class="price-before">28.40</span>
+          </p>
+          <button class="feature-btn">Learn more</button>
+        </div>
+        <div class="feature-book">
+          <img class="image" src="./image/book_7.png" />
+          <h3>Featured books</h3>
+          <p class="book-auther">John Deo</p>
+          <p class="book-category">Thriller, Horror, Romance</p>
+          <p class="price-after">
+            25.50$
+            <span class="price-before">28.40</span>
+          </p>
+          <button class="feature-btn">Learn more</button>
+        </div>
+        <div class="feature-book">
+          <img class="image" src="./image/book_8.png" />
+          <h3>Featured books</h3>
+          <p class="book-auther">John Deo</p>
+          <p class="book-category">Thriller, Horror, Romance</p>
+          <p class="price-after">
+            25.50$
+            <span class="price-before">28.40</span>
+          </p>
+          <button class="feature-btn">Learn more</button>
+        </div>
+        <div class="feature-book">
+          <img class="image" src="./image/book_9.jpg" />
+          <h3>Featured books</h3>
+          <p class="book-auther">John Deo</p>
+          <p class="book-category">Thriller, Horror, Romance</p>
+          <p class="price-after">
+            25.50$
+            <span class="price-before">28.40</span>
+          </p>
+          <button class="feature-btn">Learn more</button>
+        </div>
+        <div class="feature-book">
+          <img class="image" src="./image/book_10.png" />
+          <h3>Featured books</h3>
+          <p class="book-auther">John Deo</p>
+          <p class="book-category">Thriller, Horror, Romance</p>
+          <p class="price-after">
+            25.50$
+            <span class="price-before">28.40</span>
+          </p>
+          <button class="feature-btn">Learn more</button>
+        </div>
+        <div class="feature-book">
+          <img class="image" src="./image/book_11.jpg" />
+          <h3>Featured books</h3>
+          <p class="book-auther">John Deo</p>
+          <p class="book-category">Thriller, Horror, Romance</p>
+          <p class="price-after">
+            25.50$
+            <span class="price-before">28.40</span>
+          </p>
+          <button class="feature-btn">Learn more</button>
+        </div>
+        <div class="feature-book">
+          <img class="image" src="./image/book_12.png" />
+          <h3>Featured books</h3>
+          <p class="book-auther">John Deo</p>
+          <p class="book-category">Thriller, Horror, Romance</p>
+          <p class="price-after">
+            25.50$
+            <span class="price-before">28.40</span>
+          </p>
+          <button class="feature-btn">Learn more</button>
+        </div>
+        <div class="feature-book">
+          <img class="image" src="./image/book_13.png" />
+          <h3>Featured books</h3>
+          <p class="book-auther">John Deo</p>
+          <p class="book-category">Thriller, Horror, Romance</p>
+          <p class="price-after">
+            25.50$
+            <span class="price-before">28.40</span>
+          </p>
+          <button class="feature-btn">Learn more</button>
+        </div>
+        <div class="feature-book">
+          <img class="image" src="./image/book_14.png" />
+          <h3>Featured books</h3>
+          <p class="book-auther">John Deo</p>
+          <p class="book-category">Thriller, Horror, Romance</p>
+          <p class="price-after">
+            25.50$
+            <span class="price-before">28.40</span>
+          </p>
+          <button class="feature-btn">Learn more</button>
+        </div>
+        <div class="feature-book">
+          <img class="image" src="./image/book_15.png" />
+          <h3>Featured books</h3>
+          <p class="book-auther">John Deo</p>
+          <p class="book-category">Thriller, Horror, Romance</p>
+          <p class="price-after">
+            25.50$
+            <span class="price-before">28.40</span>
+          </p>
+          <button class="feature-btn">Learn more</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews" id="review">
+      <h2 class="reviewh2">Reviews</h2>
+      <div class="review-part">
+
+        <div class="rev">
+          <div class="profile">
+            <div class="chip"> 
+              <img src="./image/review_1.png" alt="Person" />
+               <h3 class="review-title">John Deo</h3>
+           </div>
+           <div class="icon">
+             <i class="fa-solid fa-quote-right"></i>
+           </div>
+           
+          </div>
+            <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quia,
+            iusto libero corporis hic ducimus, sed eligendi asperiores ipsum cum
+            aspernatur quibusdam quidem eius sapiente nobis corrupti odit nemo
+            magnam repudiandae?
+            </p>
+          
+
+          <div class="rate">
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa-solid fa-star-half-stroke"></span>
+          </div>
+        </div>
+
+         <div class="rev">
+          <div class="profile">
+            <div class="chip"> 
+              <img src="./image/review_2.png" alt="Person" />
+               <h3 class="review-title">John Deo</h3>
+           </div>
+           <div class="icon">
+             <i class="fa-solid fa-quote-right"></i>
+           </div>
+           
+          </div>
+            <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quia,
+            iusto libero corporis hic ducimus, sed eligendi asperiores ipsum cum
+            aspernatur quibusdam quidem eius sapiente nobis corrupti odit nemo
+            magnam repudiandae?
+            </p>
+          
+
+          <div class="rate">
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa-solid fa-star-half-stroke"></span>
+          </div>
+        </div>
+
+         <div class="rev">
+          <div class="profile">
+            <div class="chip"> 
+              <img src="./image/review_3.png" alt="Person" />
+               <h3 class="review-title">John Deo</h3>
+           </div>
+           <div class="icon">
+             <i class="fa-solid fa-quote-right"></i>
+           </div>
+           
+          </div>
+            <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quia,
+            iusto libero corporis hic ducimus, sed eligendi asperiores ipsum cum
+            aspernatur quibusdam quidem eius sapiente nobis corrupti odit nemo
+            magnam repudiandae?
+            </p>
+          
+
+          <div class="rate">
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa-solid fa-star-half-stroke"></span>
+          </div>
+        </div>
+
+         <div class="rev">
+          <div class="profile">
+            <div class="chip"> 
+              <img src="./image/review_4.png" alt="Person" />
+               <h3 class="review-title">John Deo</h3>
+           </div>
+           <div class="icon">
+             <i class="fa-solid fa-quote-right"></i>
+           </div>
+           
+          </div>
+            <p>
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quia,
+            iusto libero corporis hic ducimus, sed eligendi asperiores ipsum cum
+            aspernatur quibusdam quidem eius sapiente nobis corrupti odit nemo
+            magnam repudiandae?
+            </p>
+          
+
+          <div class="rate">
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa fa-star checked"></span>
+            <span class="fa-solid fa-star-half-stroke"></span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="banner-img">
+       <button class="btn">Learn More</button>
+
+    </div>
+
+   
+    
+    
+
+   
+    <script src="script.js"> </script>
+  </body>
+</html>
